@@ -34,7 +34,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.11.0",
     "agent-ready": "file:../..",
-    "glob": "^13.0.6",
+    "glob": "^15.0.0",
     "zod": "^3.24.0"
   },
   "devDependencies": {
